@@ -1,1 +1,1 @@
-Welcome to the App-restaurante wiki!
+El objetivo de este proyecto es el desarrollo de la aplicación de restaurante es que permita a los usuarios de forma intuitiva ver los productos que ofrece el restaurante. En la web podremos ver diferentes platos que cuente el restaurante y mirar que se encuentra disponible, cuando el usuario seleccione su producto llegara una alerta al chef para realizar la preparación del producto.

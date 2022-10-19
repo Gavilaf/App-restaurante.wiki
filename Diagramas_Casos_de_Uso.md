@@ -1,4 +1,4 @@
-Diagrama caso de uso de Root
+Diagrama caso de uso de Root (Administrador)
 
 ![image](https://user-images.githubusercontent.com/60724823/196762943-7f21dd64-fb7a-4616-80c8-7261e6338084.png)
 

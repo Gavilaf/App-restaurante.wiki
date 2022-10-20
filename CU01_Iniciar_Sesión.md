@@ -13,6 +13,7 @@
 | Acción de los actores|  Sistema|
 | --- | --- |
 | 1. El usuario ingresa nombre y contraseña.|  2. El sistema comprueba que los datos ingresados por el usuario coincidan con los de la bases de datos |
+| |  3. El sistema deja al usuario acceder al perfil. |
 
 **Flujo alterno**
 

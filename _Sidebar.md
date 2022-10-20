@@ -10,7 +10,7 @@
 #### Diseño
 * [Diagrama de concepto](Diagrama_concepto)
 * [Diagrama de clases](Diagrama_clases)
-* [Diagrama de secuencias](Diagrama_secuencias)
+* [Modelo entidad-relacion](Diagrama_secuencias)
 * [Diseño Base de datos](Base_Datos)
 #### Construcción
 * [Pruebas](pruebas_app)
